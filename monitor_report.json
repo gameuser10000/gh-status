@@ -1,6 +1,6 @@
 {
   "login": "gameuser10000",
-  "generated": "2026-11-29T04:38:55.007745+08:00",
+  "generated": "2026-11-29T16:30:31.303842+08:00",
   "counts": {
     "0": 9,
     "1": 2,
@@ -15,11 +15,11 @@
       "level": 2,
       "title": "警告",
       "reasons": [
-        "近 15 次运行失败 3 次",
+        "近 15 次运行失败 2 次",
         "但最近一次已成功，属可恢复波动",
-        "按 cron 正常（最近应触发 11-29 00:03 北京，已有对应运行）"
+        "按 cron 正常（最近应触发 11-29 08:40 北京，已有对应运行）"
       ],
-      "last_time": "2026-11-28T16:25:16+08:00",
+      "last_time": "2026-11-29T15:56:08+08:00",
       "last_conclusion": "success",
       "url": "https://github.com/gameuser10000/LWAT/actions/workflows/.github/workflows/checkin.yml"
     },
@@ -32,7 +32,7 @@
       "reasons": [
         "命中忽略规则；实际 state=active"
       ],
-      "last_time": "2026-11-29T04:38:35+08:00",
+      "last_time": "2026-11-29T16:30:13+08:00",
       "last_conclusion": null,
       "url": "https://github.com/gameuser10000/LWAT/actions/workflows/.github/workflows/monitor.yml"
     },
@@ -56,9 +56,9 @@
       "level": 0,
       "title": "正常",
       "reasons": [
-        "最近应触发 11-29 01:03 北京，仍在 GitHub 调度宽限期内"
+        "按 cron 正常（最近应触发 11-29 01:03 北京，已有对应运行）"
       ],
-      "last_time": "2026-11-28T08:27:30+08:00",
+      "last_time": "2026-11-29T06:43:19+08:00",
       "last_conclusion": "success",
       "url": "https://github.com/gameuser10000/2048/actions/workflows/.github/workflows/checkin.yml"
     },
@@ -71,7 +71,7 @@
       "reasons": [
         "运行正常"
       ],
-      "last_time": "2026-11-28T16:46:57+08:00",
+      "last_time": "2026-11-29T04:38:58+08:00",
       "last_conclusion": "success",
       "url": "https://github.com/gameuser10000/gh-status/actions/workflows/dynamic/pages/pages-build-deployment"
     },
@@ -82,9 +82,9 @@
       "level": 0,
       "title": "正常",
       "reasons": [
-        "按 cron 正常（最近应触发 11-28 08:20 北京，已有对应运行）"
+        "按 cron 正常（最近应触发 11-29 08:20 北京，已有对应运行）"
       ],
-      "last_time": "2026-11-28T16:01:31+08:00",
+      "last_time": "2026-11-29T15:40:22+08:00",
       "last_conclusion": "success",
       "url": "https://github.com/gameuser10000/jd-bean-bot/actions/workflows/.github/workflows/jd-bean.yml"
     },
@@ -95,9 +95,9 @@
       "level": 0,
       "title": "正常",
       "reasons": [
-        "最近应触发 11-29 00:20 北京，仍在 GitHub 调度宽限期内"
+        "按 cron 正常（最近应触发 11-29 00:20 北京，已有对应运行）"
       ],
-      "last_time": "2026-11-28T08:03:08+08:00",
+      "last_time": "2026-11-29T06:29:35+08:00",
       "last_conclusion": "success",
       "url": "https://github.com/gameuser10000/kuro-sign-bot/actions/workflows/.github/workflows/sign.yml"
     },
@@ -121,9 +121,9 @@
       "level": 0,
       "title": "正常",
       "reasons": [
-        "按 cron 正常（最近应触发 11-28 19:23 北京，已有对应运行）"
+        "按 cron 正常（最近应触发 11-29 12:37 北京，已有对应运行）"
       ],
-      "last_time": "2026-11-29T02:58:50+08:00",
+      "last_time": "2026-11-29T15:34:28+08:00",
       "last_conclusion": "success",
       "url": "https://github.com/gameuser10000/microsoft-rewards-auto/actions/workflows/.github/workflows/rewards.yml"
     },
@@ -134,9 +134,9 @@
       "level": 0,
       "title": "正常",
       "reasons": [
-        "按 cron 正常（最近应触发 11-29 00:03 北京，已有对应运行）"
+        "按 cron 正常（最近应触发 11-29 12:00 北京，已有对应运行）"
       ],
-      "last_time": "2026-11-28T20:29:05+08:00",
+      "last_time": "2026-11-29T06:26:38+08:00",
       "last_conclusion": "success",
       "url": "https://github.com/gameuser10000/mihoyo-checkin/actions/workflows/.github/workflows/checkin.yml"
     },
@@ -147,9 +147,9 @@
       "level": 0,
       "title": "正常",
       "reasons": [
-        "最近应触发 11-29 01:30 北京，仍在 GitHub 调度宽限期内"
+        "按 cron 正常（最近应触发 11-29 01:30 北京，已有对应运行）"
       ],
-      "last_time": "2026-11-28T08:37:44+08:00",
+      "last_time": "2026-11-29T06:54:41+08:00",
       "last_conclusion": "success",
       "url": "https://github.com/gameuser10000/nodeseek-checkin/actions/workflows/.github/workflows/checkin.yml"
     },
@@ -160,9 +160,9 @@
       "level": 0,
       "title": "正常",
       "reasons": [
-        "按 cron 正常（最近应触发 11-28 14:17 北京，已有对应运行）"
+        "按 cron 正常（最近应触发 11-29 14:17 北京，已有对应运行）"
       ],
-      "last_time": "2026-11-28T15:46:40+08:00",
+      "last_time": "2026-11-29T15:25:14+08:00",
       "last_conclusion": "success",
       "url": "https://github.com/gameuser10000/xiaomi-community-auto/actions/workflows/.github/workflows/checkin.yml"
     }
