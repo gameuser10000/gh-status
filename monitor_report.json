@@ -1,6 +1,6 @@
 {
   "login": "gameuser10000",
-  "generated": "2026-12-08T19:45:37.550046+08:00",
+  "generated": "2026-12-09T07:49:54.927913+08:00",
   "counts": {
     "0": 12,
     "1": 2,
@@ -17,7 +17,7 @@
       "reasons": [
         "命中忽略规则；实际 state=active"
       ],
-      "last_time": "2026-12-08T19:45:16+08:00",
+      "last_time": "2026-12-09T07:49:34+08:00",
       "last_conclusion": null,
       "url": "https://github.com/gameuser10000/LWAT/actions/workflows/.github/workflows/monitor.yml"
     },
@@ -41,7 +41,7 @@
       "level": 0,
       "title": "正常",
       "reasons": [
-        "按 cron 正常（最近应触发 12-08 01:03 北京，已有对应运行）"
+        "最近应触发 12-09 01:03 北京，仍在 GitHub 调度宽限期内"
       ],
       "last_time": "2026-12-08T13:37:14+08:00",
       "last_conclusion": "success",
@@ -54,7 +54,7 @@
       "level": 0,
       "title": "正常",
       "reasons": [
-        "按 cron 正常（最近应触发 12-08 08:40 北京，已有对应运行）"
+        "按 cron 正常（最近应触发 12-09 00:03 北京，已有对应运行）"
       ],
       "last_time": "2026-12-08T19:15:21+08:00",
       "last_conclusion": "success",
@@ -95,7 +95,7 @@
       "reasons": [
         "运行正常"
       ],
-      "last_time": "2026-12-08T10:40:48+08:00",
+      "last_time": "2026-12-08T19:45:42+08:00",
       "last_conclusion": "success",
       "url": "https://github.com/gameuser10000/gh-status/actions/workflows/dynamic/pages/pages-build-deployment"
     },
@@ -119,7 +119,7 @@
       "level": 0,
       "title": "正常",
       "reasons": [
-        "按 cron 正常（最近应触发 12-08 00:20 北京，已有对应运行）"
+        "最近应触发 12-09 00:20 北京，仍在 GitHub 调度宽限期内"
       ],
       "last_time": "2026-12-08T13:01:34+08:00",
       "last_conclusion": "success",
@@ -147,7 +147,7 @@
       "reasons": [
         "按 cron 正常（最近应触发 12-08 19:23 北京，已有对应运行）"
       ],
-      "last_time": "2026-12-08T18:58:21+08:00",
+      "last_time": "2026-12-09T06:26:52+08:00",
       "last_conclusion": "success",
       "url": "https://github.com/gameuser10000/microsoft-rewards-auto/actions/workflows/.github/workflows/rewards.yml"
     },
@@ -158,9 +158,9 @@
       "level": 0,
       "title": "正常",
       "reasons": [
-        "按 cron 正常（最近应触发 12-08 12:00 北京，已有对应运行）"
+        "按 cron 正常（最近应触发 12-09 00:03 北京，已有对应运行）"
       ],
-      "last_time": "2026-12-08T12:55:19+08:00",
+      "last_time": "2026-12-08T22:57:24+08:00",
       "last_conclusion": "success",
       "url": "https://github.com/gameuser10000/mihoyo-checkin/actions/workflows/.github/workflows/checkin.yml"
     },
@@ -171,7 +171,7 @@
       "level": 0,
       "title": "正常",
       "reasons": [
-        "按 cron 正常（最近应触发 12-08 01:30 北京，已有对应运行）"
+        "最近应触发 12-09 01:30 北京，仍在 GitHub 调度宽限期内"
       ],
       "last_time": "2026-12-08T13:44:45+08:00",
       "last_conclusion": "success",
