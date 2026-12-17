@@ -1,11 +1,11 @@
 {
   "login": "gameuser10000",
-  "generated": "2026-12-17T15:00:09.279802+08:00",
+  "generated": "2026-12-18T02:07:44.435094+08:00",
   "counts": {
-    "0": 10,
+    "0": 11,
     "1": 1,
     "2": 4,
-    "3": 1
+    "3": 2
   },
   "workflows": [
     {
@@ -17,11 +17,26 @@
       "reasons": [
         "最近一次运行失败（#124）",
         "近 15 次运行失败 3 次",
-        "按 cron 正常（最近应触发 12-17 08:40 北京，已有对应运行）"
+        "按 cron 正常（最近应触发 12-18 00:03 北京，已有对应运行）"
       ],
       "last_time": "2026-12-17T14:34:09+08:00",
       "last_conclusion": "failure",
       "url": "https://github.com/gameuser10000/LWAT/actions/workflows/.github/workflows/checkin.yml",
+      "reward": null
+    },
+    {
+      "repo": "gameuser10000/nte-auto-sign",
+      "name": "Auto Sign",
+      "state": "active",
+      "level": 3,
+      "title": "异常",
+      "reasons": [
+        "最近一次运行失败（#3）",
+        "近 3 次运行失败 3 次"
+      ],
+      "last_time": "2026-12-18T01:03:20+08:00",
+      "last_conclusion": "failure",
+      "url": "https://github.com/gameuser10000/nte-auto-sign/actions/workflows/.github/workflows/auto-sign.yml",
       "reward": null
     },
     {
@@ -33,7 +48,7 @@
       "reasons": [
         "近 15 次运行失败 2 次",
         "但最近一次已成功，属可恢复波动",
-        "按 cron 正常（最近应触发 12-17 01:03 北京，已有对应运行）"
+        "最近应触发 12-18 01:03 北京，仍在 GitHub 调度宽限期内"
       ],
       "last_time": "2026-12-17T07:23:59+08:00",
       "last_conclusion": "success",
@@ -63,7 +78,7 @@
       "reasons": [
         "近 15 次运行失败 6 次",
         "但最近一次已成功，属可恢复波动",
-        "按 cron 正常（最近应触发 12-17 01:30 北京，已有对应运行）"
+        "最近应触发 12-18 01:30 北京，仍在 GitHub 调度宽限期内"
       ],
       "last_time": "2026-12-17T07:29:09+08:00",
       "last_conclusion": "success",
@@ -77,11 +92,11 @@
       "level": 2,
       "title": "警告",
       "reasons": [
-        "近 15 次运行失败 6 次",
+        "近 15 次运行失败 5 次",
         "但最近一次已成功，属可恢复波动",
         "按 cron 正常（最近应触发 12-17 14:17 北京，已有对应运行）"
       ],
-      "last_time": "2026-12-17T13:50:04+08:00",
+      "last_time": "2026-12-17T21:01:11+08:00",
       "last_conclusion": "success",
       "url": "https://github.com/gameuser10000/xiaomi-community-auto/actions/workflows/.github/workflows/checkin.yml",
       "reward": "今日已签到 · ============余额 1357"
@@ -95,7 +110,7 @@
       "reasons": [
         "命中忽略规则；实际 state=active"
       ],
-      "last_time": "2026-12-17T14:59:36+08:00",
+      "last_time": "2026-12-18T02:07:14+08:00",
       "last_conclusion": null,
       "url": "https://github.com/gameuser10000/LWAT/actions/workflows/.github/workflows/monitor.yml",
       "reward": null
@@ -151,7 +166,7 @@
       "reasons": [
         "运行正常"
       ],
-      "last_time": "2026-12-17T05:27:19+08:00",
+      "last_time": "2026-12-17T15:00:14+08:00",
       "last_conclusion": "success",
       "url": "https://github.com/gameuser10000/gh-status/actions/workflows/dynamic/pages/pages-build-deployment",
       "reward": null
@@ -191,7 +206,7 @@
       "level": 0,
       "title": "正常",
       "reasons": [
-        "按 cron 正常（最近应触发 12-17 00:20 北京，已有对应运行）"
+        "最近应触发 12-18 00:20 北京，仍在 GitHub 调度宽限期内"
       ],
       "last_time": "2026-12-17T07:03:13+08:00",
       "last_conclusion": "success",
@@ -219,9 +234,9 @@
       "level": 0,
       "title": "正常",
       "reasons": [
-        "按 cron 正常（最近应触发 12-17 12:37 北京，已有对应运行）"
+        "按 cron 正常（最近应触发 12-17 19:23 北京，已有对应运行）"
       ],
-      "last_time": "2026-12-17T13:58:03+08:00",
+      "last_time": "2026-12-18T01:14:15+08:00",
       "last_conclusion": "success",
       "url": "https://github.com/gameuser10000/microsoft-rewards-auto/actions/workflows/.github/workflows/rewards.yml",
       "reward": "积分+0 · 余额 12907"
@@ -233,12 +248,26 @@
       "level": 0,
       "title": "正常",
       "reasons": [
-        "按 cron 正常（最近应触发 12-17 12:00 北京，已有对应运行）"
+        "按 cron 正常（最近应触发 12-18 00:03 北京，已有对应运行）"
       ],
-      "last_time": "2026-12-17T06:58:55+08:00",
+      "last_time": "2026-12-17T18:37:45+08:00",
       "last_conclusion": "success",
       "url": "https://github.com/gameuser10000/mihoyo-checkin/actions/workflows/.github/workflows/checkin.yml",
       "reward": "摩拉 x5000 · 凝缩以太 x2"
+    },
+    {
+      "repo": "gameuser10000/nte-auto-sign",
+      "name": "Temporary Windows build",
+      "state": "active",
+      "level": 0,
+      "title": "正常",
+      "reasons": [
+        "运行正常"
+      ],
+      "last_time": "2026-12-17T19:28:31+08:00",
+      "last_conclusion": "success",
+      "url": "https://github.com/gameuser10000/nte-auto-sign/actions/workflows/.github/workflows/temp-build-windows.yml",
+      "reward": null
     }
   ]
 }
