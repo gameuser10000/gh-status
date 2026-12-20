@@ -1,6 +1,6 @@
 {
   "login": "gameuser10000",
-  "generated": "2026-12-20T01:23:38.988944+08:00",
+  "generated": "2026-12-20T13:59:54.039294+08:00",
   "counts": {
     "0": 10,
     "1": 1,
@@ -15,11 +15,11 @@
       "level": 3,
       "title": "异常",
       "reasons": [
-        "最近一次运行失败（#128）",
-        "近 15 次运行失败 7 次",
-        "按 cron 正常（最近应触发 12-20 00:03 北京，已有对应运行）"
+        "最近一次运行失败（#130）",
+        "近 15 次运行失败 9 次",
+        "按 cron 正常（最近应触发 12-20 08:40 北京，已有对应运行）"
       ],
-      "last_time": "2026-12-19T13:42:49+08:00",
+      "last_time": "2026-12-20T13:37:25+08:00",
       "last_conclusion": "failure",
       "url": "https://github.com/gameuser10000/LWAT/actions/workflows/.github/workflows/checkin.yml",
       "reward": null
@@ -31,11 +31,11 @@
       "level": 3,
       "title": "异常",
       "reasons": [
-        "最近一次运行失败（#64）",
-        "近 15 次运行失败 3 次",
-        "按 cron 正常（最近应触发 12-19 08:20 北京，已有对应运行）"
+        "最近一次运行失败（#65）",
+        "近 15 次运行失败 4 次",
+        "按 cron 正常（最近应触发 12-20 08:20 北京，已有对应运行）"
       ],
-      "last_time": "2026-12-19T13:26:17+08:00",
+      "last_time": "2026-12-20T13:16:08+08:00",
       "last_conclusion": "failure",
       "url": "https://github.com/gameuser10000/jd-bean-bot/actions/workflows/.github/workflows/jd-bean.yml",
       "reward": null
@@ -47,11 +47,11 @@
       "level": 3,
       "title": "异常",
       "reasons": [
-        "最近一次运行失败（#120）",
-        "近 15 次运行失败 4 次",
-        "最近应触发 12-20 00:20 北京，仍在 GitHub 调度宽限期内"
+        "最近一次运行失败（#122）",
+        "近 15 次运行失败 6 次",
+        "按 cron 正常（最近应触发 12-20 00:20 北京，已有对应运行）"
       ],
-      "last_time": "2026-12-19T04:31:26+08:00",
+      "last_time": "2026-12-20T03:50:04+08:00",
       "last_conclusion": "failure",
       "url": "https://github.com/gameuser10000/kuro-sign-bot/actions/workflows/.github/workflows/sign.yml",
       "reward": null
@@ -92,14 +92,14 @@
       "level": 2,
       "title": "警告",
       "reasons": [
-        "近 15 次运行失败 6 次",
+        "近 15 次运行失败 5 次",
         "但最近一次已成功，属可恢复波动",
-        "按 cron 正常（最近应触发 12-20 00:10 北京，已有对应运行）"
+        "按 cron 正常（最近应触发 12-20 01:30 北京，已有对应运行）"
       ],
-      "last_time": "2026-12-19T05:15:45+08:00",
+      "last_time": "2026-12-20T04:24:36+08:00",
       "last_conclusion": "success",
       "url": "https://github.com/gameuser10000/nodeseek-checkin/actions/workflows/.github/workflows/checkin.yml",
-      "reward": "今日已签到 · 鸡腿余额 266"
+      "reward": "今日已签到 · 鸡腿余额 269"
     },
     {
       "repo": "gameuser10000/xiaomi-community-auto",
@@ -110,12 +110,12 @@
       "reasons": [
         "近 15 次运行失败 5 次",
         "但最近一次已成功，属可恢复波动",
-        "按 cron 正常（最近应触发 12-19 14:17 北京，已有对应运行）"
+        "按 cron 正常（最近应触发 12-20 12:17 北京，已有对应运行）"
       ],
-      "last_time": "2026-12-19T20:02:48+08:00",
+      "last_time": "2026-12-20T12:57:47+08:00",
       "last_conclusion": "success",
       "url": "https://github.com/gameuser10000/xiaomi-community-auto/actions/workflows/.github/workflows/checkin.yml",
-      "reward": "今日已签到 · ============余额 1365"
+      "reward": "成长值+4 · 余额 1369"
     },
     {
       "repo": "gameuser10000/LWAT",
@@ -126,7 +126,7 @@
       "reasons": [
         "命中忽略规则；实际 state=active"
       ],
-      "last_time": "2026-12-20T01:22:59+08:00",
+      "last_time": "2026-12-20T13:59:14+08:00",
       "last_conclusion": null,
       "url": "https://github.com/gameuser10000/LWAT/actions/workflows/.github/workflows/monitor.yml",
       "reward": null
@@ -138,9 +138,9 @@
       "level": 0,
       "title": "正常",
       "reasons": [
-        "最近应触发 12-20 01:03 北京，仍在 GitHub 调度宽限期内"
+        "按 cron 正常（最近应触发 12-20 01:03 北京，已有对应运行）"
       ],
-      "last_time": "2026-12-19T09:10:06+08:00",
+      "last_time": "2026-12-20T04:11:10+08:00",
       "last_conclusion": "success",
       "url": "https://github.com/gameuser10000/2048/actions/workflows/.github/workflows/checkin.yml",
       "reward": "今日已签到"
@@ -152,12 +152,12 @@
       "level": 0,
       "title": "正常",
       "reasons": [
-        "按 cron 正常（最近应触发 12-19 08:15 北京，已有对应运行）"
+        "按 cron 正常（最近应触发 12-20 08:15 北京，已有对应运行）"
       ],
-      "last_time": "2026-12-19T13:12:32+08:00",
+      "last_time": "2026-12-20T12:59:34+08:00",
       "last_conclusion": "success",
       "url": "https://github.com/gameuser10000/bika-checkin/actions/workflows/.github/workflows/checkin.yml",
-      "reward": "经验+10 · Lv.1 · EXP 60"
+      "reward": "经验+10 · Lv.1 · EXP 70"
     },
     {
       "repo": "gameuser10000/dsh-jailbreak-workflow",
@@ -196,7 +196,7 @@
       "reasons": [
         "运行正常"
       ],
-      "last_time": "2026-12-19T14:00:46+08:00",
+      "last_time": "2026-12-20T01:23:42+08:00",
       "last_conclusion": "success",
       "url": "https://github.com/gameuser10000/gh-status/actions/workflows/dynamic/pages/pages-build-deployment",
       "reward": null
@@ -208,12 +208,12 @@
       "level": 0,
       "title": "正常",
       "reasons": [
-        "按 cron 正常（最近应触发 12-19 08:15 北京，已有对应运行）"
+        "按 cron 正常（最近应触发 12-20 08:15 北京，已有对应运行）"
       ],
-      "last_time": "2026-12-19T12:59:29+08:00",
+      "last_time": "2026-12-20T12:50:31+08:00",
       "last_conclusion": "success",
       "url": "https://github.com/gameuser10000/jm-checkin/actions/workflows/.github/workflows/checkin.yml",
-      "reward": "金币+50 · 余额 890 · EXP+100"
+      "reward": "金币+100 · 余额 1145 · EXP+60"
     },
     {
       "repo": "gameuser10000/microsoft-rewards-auto",
@@ -236,9 +236,9 @@
       "level": 0,
       "title": "正常",
       "reasons": [
-        "按 cron 正常（最近应触发 12-19 19:23 北京，已有对应运行）"
+        "按 cron 正常（最近应触发 12-20 12:37 北京，已有对应运行）"
       ],
-      "last_time": "2026-12-19T23:56:04+08:00",
+      "last_time": "2026-12-20T13:09:35+08:00",
       "last_conclusion": "success",
       "url": "https://github.com/gameuser10000/microsoft-rewards-auto/actions/workflows/.github/workflows/rewards.yml",
       "reward": "积分+0 · 余额 12912"
@@ -250,12 +250,12 @@
       "level": 0,
       "title": "正常",
       "reasons": [
-        "按 cron 正常（最近应触发 12-20 00:03 北京，已有对应运行）"
+        "按 cron 正常（最近应触发 12-20 12:00 北京，已有对应运行）"
       ],
-      "last_time": "2026-12-19T17:40:39+08:00",
+      "last_time": "2026-12-20T03:42:17+08:00",
       "last_conclusion": "success",
       "url": "https://github.com/gameuser10000/mihoyo-checkin/actions/workflows/.github/workflows/checkin.yml",
-      "reward": "渔人吐司 x3 · 信用点 x8000"
+      "reward": "冒险家的经验 x3 · 星琼 x20"
     },
     {
       "repo": "gameuser10000/nte-auto-sign",
